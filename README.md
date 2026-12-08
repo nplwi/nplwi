@@ -1,3 +1,27 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Naufal%20Dwi%20Yusmawan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Undergraduate%20%E2%80%A2%20Software%20%26%20AI%20Engineer%20%E2%80%A2%20Game%20Builder&descSize=16&descAlignY=60" width="100%" alt="Naufal Dwi Yusmawan Header" />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+%26+Interactive+Browser+Games;Computer+Vision+%26+Machine+Learning+Pipelines;CUDA+%26+MPI+Parallel+Computing+Systems" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <a href="https://github.com/nplwi">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://linkedin.com/in/naufal-dwi-yusmawan">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:email@example.com">
+      <img src="https://img.shields.io/badge/LET'S_TALK-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
+
+  <img src="https://komarev.com/ghpvc/?username=nplwi&color=1f6feb&style=flat-square&label=Profile+Views" alt="Profile Views" />
+</div>
+
+<br />
+
 # Naufal Dwi Yusmawan, Informatics Undergraduate
 
 *Open to work — Software Engineering, Interactive Web, and Applied Machine Learning*
@@ -54,7 +78,29 @@ Informatics undergraduate at Diponegoro University (UNDIP), Indonesia. I build i
 
 ---
 
+### GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nplwi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nplwi&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="175" alt="Top Languages" />
+  <!-- Mirror fallback if github-readme-stats.vercel.app is rate-limited:
+       https://github-readme-stats-sigma-five.vercel.app/api?username=nplwi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9
+       https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=nplwi&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9 -->
+</div>
+
+---
+
 ### Connect
 
 - **GitHub:** [github.com/nplwi](https://github.com/nplwi)
 - **All Repositories:** [github.com/nplwi?tab=repositories](https://github.com/nplwi?tab=repositories)
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nplwi/nplwi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nplwi/nplwi/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nplwi/nplwi/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
