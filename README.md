@@ -2,9 +2,9 @@
 
 *Open to work — Software Engineering, Interactive Web, and Applied Machine Learning*
 
-Informatics undergraduate at Diponegoro University (UNDIP), Indonesia. I build interactive web applications, browser games, machine learning pipelines, and parallel computing systems that turn complex problems into tactile, responsive digital products.
+Informatics undergraduate at Diponegoro University (UNDIP), Indonesia. I build interactive web applications, real-time multiplayer and collaborative spaces, client-side AR media tools, browser games, machine learning pipelines, and parallel computing systems that turn complex problems into tactile, responsive digital products.
 
-**Currently exploring:** Full-stack web engineering, computer vision (YOLO), combinatorial optimization, GPU/MPI parallel computing, and interactive browser game development.
+**Currently exploring:** Full-stack web engineering, real-time synchronized apps, client-side Web AR and computer vision (MediaPipe, YOLO), combinatorial optimization, GPU/MPI parallel computing, and interactive browser game development.
 
 ---
 
@@ -12,6 +12,9 @@ Informatics undergraduate at Diponegoro University (UNDIP), Indonesia. I build i
 
 - **Warung Tycoon: Midnight Shift** — Pixel-art micro-management browser game simulating a late-night Indonesian coffee and angkringan stall. [Play Live](https://nplwi.github.io/warung-tycoon/) · [Repository](https://github.com/nplwi/warung-tycoon)
 - **BotLab: Code & Craft** — Client-side interactive coding puzzle game with 32 levels across JavaScript, Python, SQL, and C styled as a tactile papercraft workbench. [Play Live](https://nplwi.github.io/botlab-code-craft/) · [Repository](https://github.com/nplwi/botlab-code-craft)
+- **Photobooth Studio** — Client-side analog-inspired web photobooth with customizable photo strips, 15 film filters, procedural paper substrates, and real-time MediaPipe AR face accessories with zero server upload. [Live Demo](https://photobooth-studio-ten.vercel.app) · [Repository](https://github.com/nplwi/photobooth-studio)
+- **Who's The Impostor** — Real-time multiplayer party game inspired by Undercover using 4-letter room codes, secret number prompts, automated host migration, and synchronized game state. [Play Live](https://whos-the-impostor-snowy.vercel.app/) · [Repository](https://github.com/nplwi/whos-the-impostor)
+- **Shared Terrarium** — Cozy real-time shared digital aquarium and terrarium space for two—share a unique link to arrange stones, plant bonsai, care for fish, and leave floating notes with no scores or timers. [Live Demo](https://shared-terrarium.vercel.app) · [Repository](https://github.com/nplwi/shared-terrarium)
 
 ---
 
@@ -19,10 +22,12 @@ Informatics undergraduate at Diponegoro University (UNDIP), Indonesia. I build i
 
 #### Web Apps & Interactive Experiences
 
-- **Who's The Impostor** — *Real-Time Multiplayer Social Deduction Game*
-  - Built a real-time multiplayer browser game featuring room creation, automated host migration, and synchronized game state using React, TypeScript, Vite, and Firebase Realtime Database, deployed on Vercel.
-- **Photobooth Studio** — *Analog-Inspired Web Photobooth with Face AR*
+- **Who's The Impostor** — *Real-Time Multiplayer Social Deduction Game* ([Play Live](https://whos-the-impostor-snowy.vercel.app/) · [Repository](https://github.com/nplwi/whos-the-impostor))
+  - Built a real-time multiplayer browser game featuring 4-letter room creation, automated host migration, and synchronized game state using React, TypeScript, Vite, and Firebase Realtime Database, deployed on Vercel.
+- **Photobooth Studio** — *Analog-Inspired Web Photobooth with Face AR* ([Live Demo](https://photobooth-studio-ten.vercel.app) · [Repository](https://github.com/nplwi/photobooth-studio))
   - Developed a client-side interactive photobooth featuring 6 strip layouts, 15 film filters, 15 AR face effects, and 15 procedural paper substrates, powered by React, TypeScript, Tailwind CSS, and MediaPipe FaceLandmarker.
+- **Shared Terrarium** — *Real-Time Collaborative Digital Terrarium & Aquarium* ([Live Demo](https://shared-terrarium.vercel.app) · [Repository](https://github.com/nplwi/shared-terrarium))
+  - Built a relaxing, score-free shared digital space in TypeScript where two users connect via a unique link to arrange stones, grow bonsai, care for fish, and exchange floating notes in real time.
 - **Jara** — *Collaborative Task Management Platform*
   - Engineered task management and progress tracking modules featuring priority levels, due date tracking, visual progress bars, and automated overdue alerts using Laravel, PHP, and a relational database architecture.
 - **Marketplace Hub Application** — *Modular Desktop E-Commerce Platform*
