@@ -22,9 +22,8 @@
 
 <br />
 
-# Naufal Dwi Yusmawan, Informatics Undergraduate
 
-*Open to work — Software Engineering, Interactive Web, and Applied Machine Learning*
+*Software Engineering, Interactive Web, and Applied Machine Learning*
 
 Informatics undergraduate at Diponegoro University (UNDIP), Indonesia. I build interactive web applications, real-time multiplayer and collaborative spaces, client-side AR media tools, browser games, machine learning pipelines, and parallel computing systems that turn complex problems into tactile, responsive digital products.
 
