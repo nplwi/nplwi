@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Naufal Dwi Yusmawan Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Naufal%20Dwi%20Yusmawan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Undergraduate%20%E2%80%A2%20Software%20%2F%20AI%20Engineer%20%E2%80%A2%20Game%20Builder&descSize=16&descAlignY=60" width="100%" alt="Naufal Dwi Yusmawan Header" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+%26+Interactive+Browser+Games;Computer+Vision+%26+Machine+Learning+Pipelines;CUDA+%26+MPI+Parallel+Computing+Systems" alt="Typing SVG" />
